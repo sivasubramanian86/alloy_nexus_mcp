@@ -13,7 +13,6 @@ import json
 import time
 from typing import Any
 
-import google.generativeai as genai
 import vertexai
 from vertexai.generative_models import GenerativeModel, Part
 

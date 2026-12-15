@@ -4,7 +4,7 @@ import json
 from google import adk
 from .config import settings
 from .logger import structlog_logger
-from google.generativeai import GenerativeModel
+from vertexai.generative_models import GenerativeModel
 
 # MCP Server URL for the Toolbox
 TOOLBOX_MCP_URL = os.getenv("TOOLBOX_MCP_URL", "http://localhost:8081/mcp")

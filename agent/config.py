@@ -16,7 +16,7 @@ class Settings(BaseSettings):
     # ── GCP / Vertex AI ──────────────────────────────────────────────────────
     project_id: str | None   = Field(None,   env="PROJECT_ID")
     region:     str          = Field("us-central1", env="REGION")
-    gemini_model: str        = Field("gemini-2.0-flash-exp", env="GEMINI_MODEL")
+    gemini_model: str        = Field("gemini-3.8-flash-001", env="GEMINI_MODEL")
 
     # ── AlloyDB connection ───────────────────────────────────────────────────
     alloydb_db_url: str | None = Field(None, env="ALLOYDB_DB_URL")
